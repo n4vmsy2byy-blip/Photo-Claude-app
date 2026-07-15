@@ -1,0 +1,9 @@
+PySide6
+opencv-python-headless
+Pillow
+imagehash
+piexif
+geopy
+numpy
+rawpy
+requests
